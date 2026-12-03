@@ -1,3 +1,31 @@
+## 2.10.15
+- Upstream Music Assistant server update to 2.10.15
+
+### Upstream Release Notes
+## ⚠️ Important Notes
+
+This is the last patch release of 2.10! Version 2.11 lands on December 16th, and we're throwing a release party at 21:00 CET. Keep an eye on the socials to join.
+
+---
+
+## 📦 Stable Release
+
+_Changes since [2.10.14](https://github.com/music-assistant/server/releases/tag/2.10.14)_
+
+### 🐛 Bugfixes
+
+- Keep a WiiM seek from jumping ahead by the previous stream's position (by @GoatsAndMonkeys in #7271)
+- Give each self-titled album its own folder in Local files (by @OzGav in #8294)
+- Fix WebDAV setup failing for a share served at the server root (by @OzGav in #8295)
+- Turn Smart Fades off on systems below its recommended hardware (by @marcelveldt in #8369)
+- Back off when refreshing the SoundCloud access token fails (by @MarvinSchenkel in #8434)
+
+## :bow: Thanks to our contributors
+
+Special thanks to the following contributors who helped with this release:
+
+@GoatsAndMonkeys, @MarvinSchenkel, @OzGav, @marcelveldt
+
 ## 2.10.14
 - Upstream Music Assistant server update to 2.10.14
 
