@@ -1,3 +1,27 @@
+## 2.10.16
+- Upstream Music Assistant server update to 2.10.16
+
+### Upstream Release Notes
+## ⚠️ Important Notes
+
+This release fixes security issues in orjson, the JSON library Music Assistant uses, that were publicly disclosed today ([details](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)). Please update as soon as possible.
+
+---
+
+## 📦 Stable Release
+
+_Changes since [2.10.15](https://github.com/music-assistant/server/releases/tag/2.10.15)_
+
+### 🐛 Bugfixes
+
+- Use the patched meteorjson fork in place of orjson (by @marcelveldt in #8883)
+
+## :bow: Thanks to our contributors
+
+Special thanks to the following contributors who helped with this release:
+
+@marcelveldt
+
 ## 2.10.15
 - Upstream Music Assistant server update to 2.10.15
 
